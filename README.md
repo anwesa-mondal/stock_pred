@@ -1,6 +1,6 @@
-# Stock Prediction with Recurrent Neural Network
+# Stock Prediction with Long Short-Term Memory
 
-Stock price prediction with RNN. The data we used is from the Chinese stock.
+Stock price prediction with LSTM. The data we used is from the Chinese stock.
 
 ## Requirements
 
